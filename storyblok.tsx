@@ -5,15 +5,16 @@ import Services from "./components/Services";
 import ServiceCard from "./components/ServiceCard";
 import Recipes from "./components/Recipes";
 import Cards from "./components/Cards";
+import About from "./components/About";
 
-const customFetcher = async (
-  input: string,
-  options?: RequestInit
-): Promise<Response> => {
-  return fetch(input, {
-    cache: "force-cache",
-  });
-};
+// const customFetcher = async (
+//   input: string,
+//   options?: RequestInit
+// ): Promise<Response> => {
+//   return fetch(input, {
+//     cache: "force-cache",
+//   });
+// };
 
 export const storyblokAPI = storyblokInit({
   accessToken: process.env.NEXT_PUBLIC_STORYBLOK_ACCESS_TOKEN,
@@ -24,12 +25,13 @@ export const storyblokAPI = storyblokInit({
     recipes: Recipes,
     card: ServiceCard,
     cards: Cards,
+    about: About,
   },
   enableFallbackComponent: true,
   use: [apiPlugin],
 
   apiOptions: {
-    fetch: customFetcher,
+    // fetch: customFetcher,
     timeout: 3600,
   },
 });

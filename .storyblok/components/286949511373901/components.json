@@ -1,0 +1,250 @@
+[
+  {
+    "name": "about",
+    "display_name": null,
+    "description": "About section with description",
+    "created_at": "2025-09-16T08:21:38.358Z",
+    "updated_at": "2025-09-16T12:31:27.171Z",
+    "id": 91428038084944,
+    "schema": {
+      "heading": {
+        "type": "text",
+        "pos": 0,
+        "id": "-o7YPxIIQsSp_zoKjFAWKQ"
+      },
+      "description": {
+        "type": "textarea",
+        "pos": 1,
+        "id": "_qBEQe1tTKaqdwozVTWc9g"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "about",
+    "component_group_uuid": "cb563583-1a5d-4c50-9f3d-10fc703d0834",
+    "color": "#1a1f36",
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "cards",
+    "display_name": null,
+    "description": "",
+    "created_at": "2025-09-06T09:49:08.430Z",
+    "updated_at": "2025-09-08T07:10:41.840Z",
+    "id": 87910598375583,
+    "schema": {
+      "title": {
+        "type": "text",
+        "pos": 0,
+        "id": "gwyScMoKRuiUrnkjV8OpVw"
+      },
+      "description": {
+        "type": "textarea",
+        "pos": 1,
+        "id": "qK47pQ5bSTiQdQPx-Uh5gg"
+      },
+      "image": {
+        "type": "asset",
+        "pos": 2,
+        "id": "st8yvOSqTjahPZJxITW86Q"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "cards",
+    "component_group_uuid": "cb563583-1a5d-4c50-9f3d-10fc703d0834",
+    "color": "#1a1f36",
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "hero",
+    "display_name": null,
+    "description": "",
+    "created_at": "2025-09-06T09:47:28.901Z",
+    "updated_at": "2025-09-10T13:14:37.227Z",
+    "id": 87910190704797,
+    "schema": {
+      "heading": {
+        "type": "text",
+        "pos": 0,
+        "id": "967hztAfRJ-n-_Ei1B1Riw"
+      },
+      "content": {
+        "type": "textarea",
+        "pos": 1,
+        "id": "3Jp8s4SGRZ6XmQPSyV0wGQ"
+      },
+      "background_image": {
+        "type": "asset",
+        "pos": 2,
+        "filetypes": [
+          "images"
+        ],
+        "id": "awATZzZ7RYWYHO8gKgXezA"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "hero",
+    "component_group_uuid": "cb563583-1a5d-4c50-9f3d-10fc703d0834",
+    "color": "#1a1f36",
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "home",
+    "display_name": null,
+    "description": "",
+    "created_at": "2025-09-06T09:45:58.684Z",
+    "updated_at": "2025-09-12T05:40:28.023Z",
+    "id": 87909821175963,
+    "schema": {
+      "blocks": {
+        "type": "bloks",
+        "pos": 0,
+        "id": "nksQXlyxQumid_FRxYPAhQ",
+        "restrict_type": "groups",
+        "restrict_components": true,
+        "component_whitelist": [],
+        "component_group_whitelist": [
+          "cb563583-1a5d-4c50-9f3d-10fc703d0834"
+        ]
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": true,
+    "preview_tmpl": null,
+    "is_nestable": false,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "home",
+    "component_group_uuid": null,
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "recipes",
+    "display_name": null,
+    "description": "",
+    "created_at": "2025-09-10T13:57:04.935Z",
+    "updated_at": "2025-09-16T12:31:40.529Z",
+    "id": 89387110138270,
+    "schema": {
+      "heading": {
+        "type": "text",
+        "pos": 0,
+        "id": "iHJp92UuTgq1rQSMF-fxbw",
+        "display_name": "heading"
+      },
+      "description": {
+        "type": "text",
+        "pos": 1,
+        "id": "sT8VifLzQsu60EAFvJVwKg"
+      },
+      "card": {
+        "type": "options",
+        "pos": 2,
+        "id": "bDIodmOmSa6peamaYxTSQw",
+        "display_name": "card",
+        "source": "internal_stories",
+        "filter_content_type": [
+          "home"
+        ],
+        "entry_appearance": "card"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "recipes",
+    "component_group_uuid": "cb563583-1a5d-4c50-9f3d-10fc703d0834",
+    "color": "#1a1f36",
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "services",
+    "display_name": null,
+    "description": "",
+    "created_at": "2025-09-06T09:48:20.611Z",
+    "updated_at": "2025-09-08T07:25:34.867Z",
+    "id": 87910402508958,
+    "schema": {
+      "heading": {
+        "type": "text",
+        "pos": 0,
+        "id": "wCWbeQZ4QeuHEpXbWJL5Ww"
+      },
+      "content": {
+        "type": "text",
+        "pos": 1,
+        "id": "IM49IsriSGazaLwI4js11Q"
+      },
+      "card": {
+        "type": "options",
+        "pos": 3,
+        "use_uuid": true,
+        "source": "internal_stories",
+        "folder_slug": "",
+        "filter_content_type": [
+          "home"
+        ],
+        "id": "0sfSpMfESD2dDRHL8mhuZA",
+        "display_name": "Cards"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "services",
+    "component_group_uuid": "cb563583-1a5d-4c50-9f3d-10fc703d0834",
+    "color": "#1a1f36",
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  }
+]

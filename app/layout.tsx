@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { StoryblokProvider } from "../components/StoryBlokProvider";
-import { Inter } from "next/font/google";
+import { Inter, Titillium_Web } from "next/font/google";
 import Header from "@/components/Header";
 
 const inter = Inter({ weight: "variable", subsets: ["latin"] });
+
+const titillium = Titillium_Web({
+  weight: ["200", "300", "400", "600", "700", "900"],
+  subsets: ["latin"],
+});
 
 export const metadata: Metadata = {
   title: "Blog Website",
@@ -17,7 +22,7 @@ export default function RootLayout({
   return (
     <StoryblokProvider>
       <html lang="en">
-        <body className={inter.className}>
+        <body className={titillium.className}>
           <Header />
           {children}
         </body>
