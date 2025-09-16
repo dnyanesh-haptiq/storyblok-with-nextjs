@@ -1,5 +1,5 @@
 import React from "react";
-import { CardsProps } from "./../.storyblok/types/286949511373901/storyblok-components";
+import { Cards as CardsProps } from "./../.storyblok/types/286949511373901/storyblok-components";
 
 export default function Cards({ blok }: { blok: CardsProps }) {
   return (
