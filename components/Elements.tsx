@@ -1,12 +1,9 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 
-export default function Elements({ data }) {
-  const [isEnable, setEnable] = useState(false);
+export default function Elements({ data }: { data: any }) {
   const [initalVal, setValue] = useState(10);
-
-  useEffect(() => {}, []);
 
   return (
     <ul>
@@ -18,7 +15,6 @@ export default function Elements({ data }) {
 
       <button
         onClick={() => {
-          setEnable(true);
           setValue((old) => old + 10);
         }}
       >

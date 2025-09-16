@@ -1,6 +1,7 @@
 import React from "react";
 import RecipeCard from "./RecipeCard";
 import { storyblokEditable } from "@storyblok/react";
+import { RecipesProps } from "./../.storyblok/types/286949511373901/storyblok-components";
 
 export default function Recipes({ blok }) {
   return (
