@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+@theme {
+  --color-border-color: #dae4e9;
+  --color-light-blue: #004fa1;
+  --color-dark-blue: #17315b;
+  --color-drf-gray: #888888;
+  --color-primary: #0066cc;
+  --shadow-drf: 2px 2px 50px 0px #8596c342;
+}

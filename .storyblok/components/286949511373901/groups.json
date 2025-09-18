@@ -1,5 +1,19 @@
 [
   {
+    "name": "articles",
+    "id": 92096390420671,
+    "uuid": "96026f54-53cd-47de-99c3-084b84769b25",
+    "parent_id": 87910031402193,
+    "parent_uuid": "cb563583-1a5d-4c50-9f3d-10fc703d0834"
+  },
+  {
+    "name": "globals",
+    "id": 91507349775589,
+    "uuid": "663fffe3-abc1-484c-bffd-6adaad6089cc",
+    "parent_id": null,
+    "parent_uuid": null
+  },
+  {
     "name": "nestable_componets",
     "id": 87910031402193,
     "uuid": "cb563583-1a5d-4c50-9f3d-10fc703d0834",

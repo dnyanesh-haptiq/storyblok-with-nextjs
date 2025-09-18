@@ -7,16 +7,10 @@ const client = storyblokAPI();
 export default async function Homepage() {
   const { isEnabled } = await draftMode();
 
-  const response = await client.getStory(
-    "homepage-story",
-    {
-      version: "draft",
-      resolve_relations: ["services.card", "recipes.card"],
-    },
-    {
-      cache: "force-cache",
-    }
-  );
+  const response = await client.getStory("homepage-story", {
+    version: "draft",
+    resolve_relations: ["services.card", "recipes.card"],
+  });
 
   return <StoryblokStory story={response.data.story} />;
 }

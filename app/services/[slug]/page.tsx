@@ -12,5 +12,4 @@ export default async function page({ params }: { params: { slug: string } }) {
   console.log(response);
 
   return <StoryblokStory story={response.data.story} />;
-  return <></>;
 }

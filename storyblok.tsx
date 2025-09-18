@@ -6,6 +6,7 @@ import ServiceCard from "./components/ServiceCard";
 import Recipes from "./components/Recipes";
 import Cards from "./components/Cards";
 import About from "./components/About";
+import Articles from "./components/Articles";
 
 // const customFetcher = async (
 //   input: string,
@@ -26,6 +27,7 @@ export const storyblokAPI = storyblokInit({
     card: ServiceCard,
     cards: Cards,
     about: About,
+    articles: Articles,
   },
   enableFallbackComponent: true,
   use: [apiPlugin],
