@@ -1,6 +1,5 @@
 import { Home } from "@/.storyblok/types/286949511373901/storyblok-components";
 import { ISbStoryData } from "@storyblok/react";
-import Image from "next/image";
 import React from "react";
 
 export default function RecipeCard({
@@ -16,7 +15,7 @@ export default function RecipeCard({
   return (
     <div className="rounded-sm overflow-hidden">
       <div className="w-96 h-100 relative">
-        <Image
+        <img
           src={(content?.image?.filename as string) || ""}
           alt=""
           className="w-full h-full object-fit-cover"

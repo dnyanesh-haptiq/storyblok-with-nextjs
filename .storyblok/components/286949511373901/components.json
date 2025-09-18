@@ -35,6 +35,99 @@
     "metadata": {}
   },
   {
+    "name": "article",
+    "display_name": null,
+    "description": "",
+    "created_at": "2025-09-18T06:12:34.683Z",
+    "updated_at": "2025-09-18T06:14:39.642Z",
+    "id": 92104108789043,
+    "schema": {
+      "image": {
+        "type": "asset",
+        "pos": 0,
+        "id": "8bHvqaMITEW4DjYWjqu71g"
+      },
+      "title": {
+        "type": "text",
+        "pos": 1,
+        "id": "fBkN_kp9Smi2isUUvu_iXA"
+      },
+      "description": {
+        "type": "textarea",
+        "pos": 2,
+        "id": "iS4mqbD6Qx6TLSM72ibYJw"
+      },
+      "created_at": {
+        "type": "datetime",
+        "pos": 3,
+        "id": "T-vNrqv7SIi7ATSTk2C7nQ"
+      },
+      "author": {
+        "type": "text",
+        "pos": 4,
+        "id": "uTukvGnnSTKJS6oV_pdCeg"
+      },
+      "url": {
+        "type": "text",
+        "pos": 5,
+        "id": "tR7GbQ67QJqsZjFGlnbdMg"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "article",
+    "component_group_uuid": "96026f54-53cd-47de-99c3-084b84769b25",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "articles",
+    "display_name": null,
+    "description": "",
+    "created_at": "2025-09-18T06:06:21.730Z",
+    "updated_at": "2025-09-18T09:32:12.173Z",
+    "id": 92102581173481,
+    "schema": {
+      "title": {
+        "type": "text",
+        "pos": 0,
+        "id": "G5KYoQXsRRW271L1blTWuA"
+      },
+      "blocks": {
+        "type": "options",
+        "pos": 1,
+        "id": "Z8uaNGXKTQOJmLcVqia4ag",
+        "display_name": "articles",
+        "source": "internal_stories",
+        "folder_slug": ""
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "articles",
+    "component_group_uuid": "96026f54-53cd-47de-99c3-084b84769b25",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
     "name": "cards",
     "display_name": null,
     "description": "",
@@ -122,7 +215,7 @@
     "display_name": null,
     "description": "",
     "created_at": "2025-09-06T09:45:58.684Z",
-    "updated_at": "2025-09-12T05:40:28.023Z",
+    "updated_at": "2025-09-18T09:30:06.741Z",
     "id": 87909821175963,
     "schema": {
       "blocks": {
@@ -133,7 +226,9 @@
         "restrict_components": true,
         "component_whitelist": [],
         "component_group_whitelist": [
-          "cb563583-1a5d-4c50-9f3d-10fc703d0834"
+          "cb563583-1a5d-4c50-9f3d-10fc703d0834",
+          "96026f54-53cd-47de-99c3-084b84769b25",
+          "663fffe3-abc1-484c-bffd-6adaad6089cc"
         ]
       }
     },

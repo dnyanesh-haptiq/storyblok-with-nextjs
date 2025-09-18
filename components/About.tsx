@@ -1,10 +1,12 @@
 "use client";
+
 import { About as AboutProps } from "@/.storyblok/types/286949511373901/storyblok-components";
 import React, { useEffect, useRef, useState } from "react";
 
 export default function About({ blok }: { blok: AboutProps }) {
   const [isExpanded, setIsExpanded] = useState(false);
-  const [isButtonVisible, setButtonVisible] = useState(true);
+  const [isButtonVisible, setButtonVisible] = useState(false);
+
   const divElementRef = useRef<HTMLDivElement>(null);
 
   const resizeFunction = () => {
